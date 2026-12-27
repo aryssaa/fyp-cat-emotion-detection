@@ -1,0 +1,50 @@
+# Python
+**/venv/
+**/.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Machine learning model weights
+*.h5
+*.keras
+*.pt
+*.pth
+*.tflite
+*.ckpt
+*.pb
+
+# Flutter
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/ios/Pods/
+**/ios/Flutter/ephemeral/
+**/android/.gradle/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Environment and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary files
+*.log
+*.dill
+*.zip
+
+# YOLO generated outputs
+runs/
+
+# Uploaded temporary files
+uploads/
